@@ -1,0 +1,5 @@
+hojas evaluadas: 94143280
+subconjuntos con exactamente 5 distancias: 1318
+clases de similitud (fuerza bruta): 15
+clases de similitud (búsqueda con poda, M=100): 15
+¿coinciden exactamente?: true

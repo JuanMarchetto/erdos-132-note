@@ -1,0 +1,106 @@
+# n=10 k=5 max_norm=100 -> 15 clases de similitud
+## clase 1
+points: [(0, 0), (0, 1), (0, 2), (0, 3), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (3, 0)]
+profile_by_sqdist: [(1, 18), (3, 9), (4, 9), (7, 6), (9, 3)]
+mult_vector_sorted_by_sqdist: [18, 9, 9, 6, 3]
+diameter_sq: 9 diameter_mult: 3
+contains_R6plus: true
+chiral: false
+## clase 2
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (1, 2), (2, -1), (2, 0), (2, 1)]
+profile_by_sqdist: [(1, 19), (3, 11), (4, 8), (7, 6), (9, 1)]
+mult_vector_sorted_by_sqdist: [19, 11, 8, 6, 1]
+diameter_sq: 9 diameter_mult: 1
+contains_R6plus: true
+chiral: false
+## clase 3
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (1, 2), (2, -1), (2, 0), (3, -1)]
+profile_by_sqdist: [(1, 18), (3, 10), (4, 8), (7, 7), (9, 2)]
+mult_vector_sorted_by_sqdist: [18, 10, 8, 7, 2]
+diameter_sq: 9 diameter_mult: 2
+contains_R6plus: true
+chiral: true
+## clase 4
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (1, 2), (2, -1), (2, 0), (3, 0)]
+profile_by_sqdist: [(1, 17), (3, 11), (4, 8), (7, 7), (9, 2)]
+mult_vector_sorted_by_sqdist: [17, 11, 8, 7, 2]
+diameter_sq: 9 diameter_mult: 2
+contains_R6plus: true
+chiral: true
+## clase 5
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (1, 2), (2, -1), (2, 1), (3, -1)]
+profile_by_sqdist: [(1, 16), (3, 10), (4, 8), (7, 9), (9, 2)]
+mult_vector_sorted_by_sqdist: [16, 10, 8, 9, 2]
+diameter_sq: 9 diameter_mult: 2
+contains_R6plus: false
+chiral: true
+## clase 6
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (1, 2), (2, -1), (3, -1), (3, 0)]
+profile_by_sqdist: [(1, 15), (3, 9), (4, 8), (7, 10), (9, 3)]
+mult_vector_sorted_by_sqdist: [15, 9, 8, 10, 3]
+diameter_sq: 9 diameter_mult: 3
+contains_R6plus: false
+chiral: true
+## clase 7
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (1, 2), (2, 0), (3, -1), (3, 0)]
+profile_by_sqdist: [(1, 16), (3, 9), (4, 9), (7, 8), (9, 3)]
+mult_vector_sorted_by_sqdist: [16, 9, 9, 8, 3]
+diameter_sq: 9 diameter_mult: 3
+contains_R6plus: false
+chiral: false
+## clase 8
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (2, -1), (2, 0), (2, 1), (3, -1)]
+profile_by_sqdist: [(1, 18), (3, 11), (4, 9), (7, 6), (9, 1)]
+mult_vector_sorted_by_sqdist: [18, 11, 9, 6, 1]
+diameter_sq: 9 diameter_mult: 1
+contains_R6plus: true
+chiral: false
+## clase 9
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (2, -1), (2, 0), (2, 1), (3, 0)]
+profile_by_sqdist: [(1, 18), (3, 11), (4, 8), (7, 7), (9, 1)]
+mult_vector_sorted_by_sqdist: [18, 11, 8, 7, 1]
+diameter_sq: 9 diameter_mult: 1
+contains_R6plus: true
+chiral: true
+## clase 10
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (2, -1), (2, 1), (3, -1), (3, 0)]
+profile_by_sqdist: [(1, 15), (3, 11), (4, 8), (7, 9), (9, 2)]
+mult_vector_sorted_by_sqdist: [15, 11, 8, 9, 2]
+diameter_sq: 9 diameter_mult: 2
+contains_R6plus: false
+chiral: true
+## clase 11
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 1), (2, 0), (2, 1), (3, -1), (3, 0)]
+profile_by_sqdist: [(1, 17), (3, 10), (4, 8), (7, 8), (9, 2)]
+mult_vector_sorted_by_sqdist: [17, 10, 8, 8, 2]
+diameter_sq: 9 diameter_mult: 2
+contains_R6plus: false
+chiral: true
+## clase 12
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 2), (2, -1), (2, 0), (2, 1), (3, 0)]
+profile_by_sqdist: [(1, 15), (3, 10), (4, 9), (7, 9), (9, 2)]
+mult_vector_sorted_by_sqdist: [15, 10, 9, 9, 2]
+diameter_sq: 9 diameter_mult: 2
+contains_R6plus: false
+chiral: true
+## clase 13
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 2), (2, -1), (2, 1), (3, -1), (3, 0)]
+profile_by_sqdist: [(1, 13), (3, 9), (4, 8), (7, 12), (9, 3)]
+mult_vector_sorted_by_sqdist: [13, 9, 8, 12, 3]
+diameter_sq: 9 diameter_mult: 3
+contains_R6plus: false
+chiral: false
+## clase 14
+points: [(0, 0), (0, 1), (0, 2), (1, -1), (1, 0), (1, 2), (2, 0), (2, 1), (3, -1), (3, 0)]
+profile_by_sqdist: [(1, 14), (3, 10), (4, 8), (7, 10), (9, 3)]
+mult_vector_sorted_by_sqdist: [14, 10, 8, 10, 3]
+diameter_sq: 9 diameter_mult: 3
+contains_R6plus: false
+chiral: false
+## clase 15
+points: [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (2, -1), (2, 0), (2, 1), (3, -1), (3, 0)]
+profile_by_sqdist: [(1, 18), (3, 11), (4, 8), (7, 6), (9, 2)]
+mult_vector_sorted_by_sqdist: [18, 11, 8, 6, 2]
+diameter_sq: 9 diameter_mult: 2
+contains_R6plus: true
+chiral: false

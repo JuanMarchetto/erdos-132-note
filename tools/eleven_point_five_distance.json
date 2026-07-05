@@ -1,0 +1,97 @@
+{
+ "topic": "E11(5): TODOS los 11-point 5-distance sets del plano — coordenadas exactas y perfiles de multiplicidad (cierre de n=11 de Erdős #132, módulo Wei 2011)",
+ "generated": "2026-07-04",
+ "generated_by": "agente de cotejo Fase B (colisión de literatura n=11), pipeline Erdős #132; insumos: wei-xcheck/results/e11_lattice.json (enumeración reticular exhaustiva propia) + literature/wei2011_fig4_hypothesis.json (lectura de la Figura 4 verificada aritméticamente) + cotejo canónico exacto de este agente",
+ "classification_theorem": {
+  "statement_verbatim": "There are four 11-point 5-distance sets in the plane to within isomorphism, that are R11 and the three configurations given in Figure 4.",
+  "source": "Xianglin Wei, 'Classification of eleven-point five-distance sets in the plane', Ars Combinatoria 102 (2011) 505-515, Theorem 13 (p. 514); Figura 4 en p. 515; copia local sources/wei2011.pdf (escaneo sin capa de texto)",
+  "equivalence": "isomorphic = semejanza (transformación similar), la misma relación que usamos; la prueba (p. 515) dice explícitamente que las 3 configuraciones no regulares están contenidas en el retículo triangular L△",
+  "scope": "TODOS los conjuntos de 11 puntos con exactamente 5 distancias (no solo máximos; g(5)=12)",
+  "completeness_caveat": "el paper omite partes de pruebas por espacio (p. 506: 'some proofs are omitted because of the restriction of the length of the paper'); por eso este archivo registra además la verificación computacional independiente de la parte reticular (abajo) y la Fase C sigue como verificación de completitud sin cota"
+ },
+ "cross_check_verdict": {
+  "verdict": "MATCH_LIMPIO",
+  "date": "2026-07-04",
+  "detail": "la enumeración reticular exhaustiva propia (wei-xcheck, aritmética entera Loeschian, dedup canónico exacto gcd-Eisenstein + D6 + traslación, escalera M=30/60/100/147/300 estable en 3) halla EXACTAMENTE 3 clases de similitud reticulares, y las 3 coinciden UNA A UNA (igualdad de forma canónica exacta, no solo de perfil) con las 3 configuraciones leídas de la Figura 4 del escaneo (hipótesis por medición de píxeles a 600 dpi, verificada con aritmética entera). Ninguna clase de más, ninguna de menos, ninguna figura ambigua. Con R11 (no reticular), E11(5) = 4 clases — coincide con Theorem 13 sin delta.",
+  "figure4_pairing": {
+   "fig4_izquierda (hexágono con agujero central)": "clase 3",
+   "fig4_centro (trapecio 2-3-4 con base larga)": "clase 2",
+   "fig4_derecha (zigzag con muesca)": "clase 1"
+  },
+  "pairwise_nonsimilarity": "las 4 clases son dos a dos NO semejantes: las 3 reticulares tienen formas canónicas exactas distintas y perfiles de multiplicidad distintos ((21,13,10,9,2), (20,12,10,10,3), (18,12,10,12,3) por distancia² creciente); R11 tiene perfil (11,11,11,11,11) distinto de los tres, y además no es semejante a NINGÚN conjunto reticular: las razones de distancias² de un conjunto de L△ son racionales (cocientes de enteros Loeschian), mientras que en R11 la razón d2²/d1² = 4cos²(π/11) = 2+2cos(2π/11) es un irracional de grado 5 sobre Q",
+  "t12_consistency": "las 3 clases reticulares son exactamente las 3 órbitas de 'T12 menos un punto', donde T12 = máximo único de 12 puntos y 5 distancias (Shinohara 2008), perfil de T12 = (24,15,12,12,3) por d² creciente: clase 1 = borrado de la órbita genérica de 6 (puntos tipo (1,0)); clase 2 = borrado de la órbita de 3 de puntos medios de lado (tipo (2,0)); clase 3 = borrado de la órbita de 3 de puntos interiores (tipo (1,2)) — verificado por forma canónica exacta"
+ },
+ "embedding": "punto reticular (a,b) -> a*(1,0) + b*(1/2, sqrt(3)/2); distancia² = a² + ab + b² (entero Loeschian, exacto). Las 3 clases reticulares tienen distancias² {1,3,4,7,9} y diámetro² = 9 en forma primitiva.",
+ "lattice_classes": [
+  {
+   "class_id": 1,
+   "wei_figure": "Fig. 4 derecha (zigzag: muesca a media altura a la izquierda, protuberancia a la derecha)",
+   "t12_deletion": "T12 menos un punto de la órbita genérica de tamaño 6 (tipo (1,0))",
+   "lattice_coords_a_b": [[0,0],[0,1],[0,2],[1,-1],[1,0],[1,1],[1,2],[2,-1],[2,0],[2,1],[3,-1]],
+   "sqdist_multiplicities": {"1": 21, "3": 13, "4": 10, "7": 9, "9": 2},
+   "mult_vector_by_increasing_sqdist": [21, 13, 10, 9, 2],
+   "diameter_sq": 9,
+   "diameter_multiplicity": 2,
+   "contains_R6plus": true,
+   "chiral": true,
+   "profile_multiset": [2, 9, 10, 13, 21],
+   "ten_subsets_e10_class_ids": [2, 3, 4, 5, 8, 9, 10, 11, 12, 15]
+  },
+  {
+   "class_id": 2,
+   "wei_figure": "Fig. 4 centro (trapecio triangulado 2-3-4 más dos puntos inferiores con borde largo sin punto medio)",
+   "t12_deletion": "T12 menos un punto de la órbita de tamaño 3 de puntos medios de lado (tipo (2,0))",
+   "lattice_coords_a_b": [[0,0],[0,1],[0,2],[1,-1],[1,0],[1,1],[1,2],[2,-1],[2,0],[3,-1],[3,0]],
+   "sqdist_multiplicities": {"1": 20, "3": 12, "4": 10, "7": 10, "9": 3},
+   "mult_vector_by_increasing_sqdist": [20, 12, 10, 10, 3],
+   "diameter_sq": 9,
+   "diameter_multiplicity": 3,
+   "contains_R6plus": true,
+   "chiral": false,
+   "profile_multiset": [3, 10, 10, 12, 20],
+   "ten_subsets_e10_class_ids": [3, 4, 6, 7, 11, 14]
+  },
+  {
+   "class_id": 3,
+   "wei_figure": "Fig. 4 izquierda (hexágono con agujero hexagonal central vacío y franja inferior triangulada)",
+   "t12_deletion": "T12 menos un punto de la órbita de tamaño 3 de puntos interiores (tipo (1,2))",
+   "lattice_coords_a_b": [[0,0],[0,1],[0,2],[1,-1],[1,0],[1,1],[1,2],[2,-1],[2,1],[3,-1],[3,0]],
+   "sqdist_multiplicities": {"1": 18, "3": 12, "4": 10, "7": 12, "9": 3},
+   "mult_vector_by_increasing_sqdist": [18, 12, 10, 12, 3],
+   "diameter_sq": 9,
+   "diameter_multiplicity": 3,
+   "contains_R6plus": false,
+   "chiral": false,
+   "profile_multiset": [3, 10, 12, 12, 18],
+   "ten_subsets_e10_class_ids": [5, 6, 10, 12, 13, 14]
+  }
+ ],
+ "nonlattice_classes": [
+  {
+   "name": "R11",
+   "description": "11-ágono regular (radio R); 5 distancias por floor(11/2)=5",
+   "coordinates": "polares exactas: (R, 2πk/11) k=0..10; no admite coordenadas en un cuerpo cuadrático",
+   "sqdists_exact": "con R=1: d_k² = 2 - 2cos(2πk/11) = 4sin²(kπ/11), k=1..5; son exactamente las 5 raíces de y⁵ - 11y⁴ + 44y³ - 77y² + 55y - 11 (irreducible por Eisenstein en 11; derivado exacto sustituyendo x = 2-y en el polinomio mínimo x⁵+x⁴-4x³-3x²+3x+1 de 2cos(2π/11)); viven en el subcuerpo real Q(ζ11)⁺, de grado 5 sobre Q",
+   "distinctness_proof": "sin estrictamente creciente en [0,π/2] y kπ/11 ≤ 5π/11 < π/2 para k=1..5 ⇒ las 5 cuerdas son distintas (exacto)",
+   "multiplicity_proof": "cada clase de cuerda k=1..5 tiene exactamente 11 pares (órbita bajo la rotación de orden 11; 11 impar ⇒ ninguna cuerda es diámetro doble) — combinatorio exacto",
+   "profile_multiset": [11, 11, 11, 11, 11],
+   "diameter": "2R·sin(5π/11), multiplicidad 11",
+   "not_lattice_proof": "en cualquier subconjunto de L△ toda razón de distancias² es racional (cociente de enteros Loeschian, invariante por semejanza); en R11 d_2²/d_1² = 4cos²(π/11) = 2 + 2cos(2π/11), y 2cos(2π/11) tiene grado 5 sobre Q ⇒ la razón es irracional ⇒ R11 no es semejante a ningún conjunto reticular (exacto)",
+   "verified": "polinomio de distancias² derivado con aritmética entera exacta sobre coeficientes (scratch cotejo.py §8) + sanidad numérica no decisoria (residuos ≤ 3e-13)"
+  }
+ ],
+ "erdos132_n11_check": {
+  "window_T1": "T1 requiere una asignación con m1 ∈ [2,7] y m_i ≥ 12 para i ≥ 2 (math/reduction.md). Clases reticulares: multiplicidades ordenadas (2,9,10,13,21), (3,10,10,12,20), (3,10,12,12,18) — cada una tiene ≥ 2 multiplicidades ≤ 10, así que NINGUNA asignación funciona. R11: (11,11,11,11,11), 11 > 7 y 11 < 12 ⇒ fuera. CONCLUSIÓN: n=11 CERRADO módulo Wei 2011 Thm 13 (+ verificación computacional propia de la parte reticular).",
+  "window_T2": "T2 (descenso a n=12, k=6) requiere m_i ∈ [3,13] para todo i: clase 1 viola con 21 y 2; clase 2 viola con 20; clase 3 viola con 18. R11 SÍ está en T2 (todas las m_i = 11) ⇒ R11 es el ÚNICO candidato de E11(5) para la búsqueda de extensión de n=12, k=6.",
+  "dependencies": "la completitud de esta lista descansa en (a) Wei 2011 Thm 13 (citation-strength, con el caveat de pruebas abreviadas) y (b) para la parte reticular, la enumeración propia con cota de parche generosa (escalera M=30/60/100/147/300 estable; ver wei-xcheck/results/e11_lattice.json para la justificación condicional-estructural). Verificación de completitud sin cota = Fase C."
+ },
+ "verification_summary": [
+  "enumeración reticular exhaustiva propia (crate standalone wei-xcheck, Rust, aritmética entera Loeschian pura, dedup canónico exacto = reducción primitiva por gcd de Eisenstein + mínimo lexicográfico bajo D6 orden 12 + traslación): EXACTAMENTE 3 clases, estable en la escalera M=30/60/100/147/300 (M=300 cubre diámetro² primitivo ≤ 300 = 33x el diámetro² real 9)",
+  "sanity del enumerador: con n=10 reproduce punto a punto las 15 clases reticulares de E10(5) (ten_point_five_distance.json)",
+  "extracción de la Figura 4 del escaneo a 600 dpi + hipótesis de coordenadas por medición de píxeles (zoom 3x, ~305 px/unidad) verificada con aritmética entera: 11 puntos, 55 pares, 5 distancias² {1,3,4,7,9} por configuración (wei2011_fig4_hypothesis.json)",
+  "cotejo canónico exacto (implementación Python independiente del Rust): biyección 3<->3 entre enumeración e hipótesis de Figura 4 por IGUALDAD DE FORMA CANÓNICA (similitud = congruencia en primitivos, lema n10-collision.md §2.2); perfiles recomputados independientemente y coincidentes con el JSON de enumeración; quiralidades coincidentes (clase 1 quiral, 2 y 3 aquirales)",
+  "consistencia estructural: las 3 clases = las 3 órbitas de borrado de T12 (órbitas 6+3+3, verificado por forma canónica); los 33 10-subsets (11 por clase) tienen todos exactamente 5 distancias y caen en clases reticulares conocidas de E10(5)",
+  "R11: 5 distancias distintas y multiplicidades 11 por argumento combinatorio exacto; polinomio mínimo de las distancias² derivado exacto; no-reticularidad probada por racionalidad de razones Loeschian vs grado 5 de 2cos(2π/11)",
+  "VEREDICTO: MATCH LIMPIO con Wei 2011 Theorem 13 — E11(5) = 4 clases (R11 + 3 reticulares), sin delta, sin ambigüedad de figura (a diferencia de Wei 2012, donde encontramos el erratum 2c≅2h, aquí las 3 figuras están correctas y son clases distintas)"
+ ]
+}

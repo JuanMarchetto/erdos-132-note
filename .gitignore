@@ -1,0 +1,9 @@
+target/
+Cargo.lock
+*.aux
+*.log
+*.out
+*.blg
+*.synctex.gz
+*.toc
+__pycache__/

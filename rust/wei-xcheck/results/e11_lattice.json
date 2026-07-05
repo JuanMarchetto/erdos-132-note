@@ -1,0 +1,72 @@
+{
+ "topic": "E11(5) reticular: TODAS las clases de similitud de 11-point 5-distance subsets de L-triangular (cross-check computacional de Wei 2011, Ars Combin. 102, Thm 13)",
+ "generated": "2026-07-04",
+ "generated_by": "wei-xcheck (crate standalone, replica la maquinaria verificada de rust/distgeom/src/lattice.rs usada en el cierre de n=10)",
+ "embedding": "punto reticular (a,b) -> a*(1,0) + b*(1/2, sqrt(3)/2); distancia^2 = a^2 + ab + b^2 (Loeschian, entero, exacto; ninguna decision por punto flotante)",
+ "equivalence": "similitud; dedup exacto = reduccion primitiva por gcd de Eisenstein (maneja escalas/sub-reticulos) + forma canonica bajo grupo puntual D6 de orden 12 + traslacion (lema de n10-collision.md 2.2: clases de similitud de primitivos = clases de congruencia)",
+ "patch_bound": {
+  "ladder": [30,60,100,147,300],
+  "stable_across_ladder": true,
+  "guarantee": "toda clase cuyo representante primitivo tiene diametro^2 <= M aparece (traslacion del punto lex-minimo al origen; DFS sobre candidatos lex-positivos de norma <= M con poda |distancias^2|>5)",
+  "justification": "(1) Condicional-estructural: todo 10-subset de un 11-point 5-distance set tiene >=5 distancias (Erdos-Fishburn g(4)=9) y <=5, o sea exactamente 5; las 15 clases reticulares de E10(5) (re-derivadas exhaustivamente en n10-collision.md hasta diametro^2 primitivo 100 + fuerza bruta pura) tienen todas distancias^2 {1,3,4,7,9} en forma primitiva, asi que el 10-subset diametral fuerza distancias^2(X) = N*{1,3,4,7,9} y diametro^2(X) = 9N con N = norma del contenido de Eisenstein del subset. (2) No hay cota a priori sobre N para X primitivo sin mas trabajo, asi que la cota es GENEROSA y empirica, igual que en n=10: escalera M=30/60/100/147/300 (300 cubre contenido de norma Loeschian N <= 33, o sea diametro^2 <= 297 = 33x el diametro^2 real de todas las clases halladas, que es 9) con conteo estable en todos los niveles. La justificacion de n=10 (estabilidad M=30/60/100 + fuerza bruta en la bola N<=9) no se transfiere directa a n=11 (la fuerza bruta seria C(120,10) subconjuntos); la reemplazan la escalera mas generosa y el argumento condicional (1). Este run es un cross-check; la prueba de completitud sin cota es la Fase C."
+ },
+ "sanity_check_n10": {
+  "description": "mismo enumerador con n=10 k=5 M=100 debe reproducir las 15 clases reticulares de las 19 de E10(5) (n10-collision.md 4a, ten_point_five_distance.json)",
+  "classes_found": 15,
+  "expected": 15,
+  "count_and_sqdists_ok": true,
+  "canonical_points_match_e10_M100": true,
+  "seconds": 0.2
+ },
+ "n": 11,
+ "k": 5,
+ "class_count": 3,
+ "expected_from_wei_thm13": 3,
+ "expectation_note": "Wei 2011 Thm 13: E11(5) = R11 + 3 configs de Fig. 4, las tres en L-triangular; R11 NO es reticular, asi que la parte reticular debe dar exactamente 3",
+ "ladder_runs": [{"max_norm": 30, "classes": 3, "seconds": 0.0}, {"max_norm": 60, "classes": 3, "seconds": 0.0}, {"max_norm": 100, "classes": 3, "seconds": 0.3}, {"max_norm": 147, "classes": 3, "seconds": 0.9}, {"max_norm": 300, "classes": 3, "seconds": 7.3}],
+ "threads": 12,
+ "classes": [
+  {
+   "class_id": 1,
+   "lattice_coords_a_b": [[0,0],[0,1],[0,2],[1,-1],[1,0],[1,1],[1,2],[2,-1],[2,0],[2,1],[3,-1]],
+   "sqdist_set": [1,3,4,7,9],
+   "profile_by_increasing_sqdist": [[1,21],[3,13],[4,10],[7,9],[9,2]],
+   "mult_vector_by_increasing_sqdist": [21,13,10,9,2],
+   "mult_vector_decreasing": [21,13,10,9,2],
+   "diameter_sq": 9,
+   "diameter_mult": 2,
+   "contains_R6plus": true,
+   "chiral": true,
+   "ten_subsets_e10_class_ids": [2,3,4,5,8,9,10,11,12,15],
+   "all_ten_subsets_are_known_e10_lattice_classes": true
+  },
+  {
+   "class_id": 2,
+   "lattice_coords_a_b": [[0,0],[0,1],[0,2],[1,-1],[1,0],[1,1],[1,2],[2,-1],[2,0],[3,-1],[3,0]],
+   "sqdist_set": [1,3,4,7,9],
+   "profile_by_increasing_sqdist": [[1,20],[3,12],[4,10],[7,10],[9,3]],
+   "mult_vector_by_increasing_sqdist": [20,12,10,10,3],
+   "mult_vector_decreasing": [20,12,10,10,3],
+   "diameter_sq": 9,
+   "diameter_mult": 3,
+   "contains_R6plus": true,
+   "chiral": false,
+   "ten_subsets_e10_class_ids": [3,4,6,7,11,14],
+   "all_ten_subsets_are_known_e10_lattice_classes": true
+  },
+  {
+   "class_id": 3,
+   "lattice_coords_a_b": [[0,0],[0,1],[0,2],[1,-1],[1,0],[1,1],[1,2],[2,-1],[2,1],[3,-1],[3,0]],
+   "sqdist_set": [1,3,4,7,9],
+   "profile_by_increasing_sqdist": [[1,18],[3,12],[4,10],[7,12],[9,3]],
+   "mult_vector_by_increasing_sqdist": [18,12,10,12,3],
+   "mult_vector_decreasing": [18,12,12,10,3],
+   "diameter_sq": 9,
+   "diameter_mult": 3,
+   "contains_R6plus": false,
+   "chiral": false,
+   "ten_subsets_e10_class_ids": [5,6,10,12,13,14],
+   "all_ten_subsets_are_known_e10_lattice_classes": true
+  }
+ ]
+}
